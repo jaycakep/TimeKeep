@@ -147,7 +147,7 @@ cmake --build .
 3. **Toggle Alarm**
 
    - Pilih alarm di list
-   - Klik **� On/Off** untuk aktifkan/nonaktifkan
+   - Klik **🔔 On/Off** untuk aktifkan/nonaktifkan
 4. **Hapus Alarm**
 
    - Pilih alarm di list
