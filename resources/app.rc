@@ -1,0 +1,37 @@
+#include <windows.h>
+
+// Define icon resource ID
+#define IDI_ICON1 101
+
+// Define icon resource
+IDI_ICON1 ICON "app.ico"
+
+// Version Information
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION     1,0,0,0
+PRODUCTVERSION  1,0,0,0
+FILEFLAGSMASK   0x3fL
+FILEFLAGS       0x0L
+FILEOS          VOS_NT_WINDOWS32
+FILETYPE        VFT_APP
+FILESUBTYPE     VFT2_UNKNOWN
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "CompanyName",      "Giant RJ"
+            VALUE "FileDescription",  "TimeKeep - Smart Alarm & Timer Manager"
+            VALUE "FileVersion",      "1.0.0.0"
+            VALUE "InternalName",     "TimeKeep"
+            VALUE "LegalCopyright",   "Copyright (C) 2026"
+            VALUE "OriginalFilename", "TimeKeep.exe"
+            VALUE "ProductName",      "TimeKeep"
+            VALUE "ProductVersion",   "1.0.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
